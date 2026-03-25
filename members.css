@@ -1,0 +1,148 @@
+:root {
+    --cursor-x: 50vw;
+    --cursor-y: 50vh;
+    --main-indigo-rgb: 99, 102, 241;
+    --main-pink-rgb: 236, 72, 153;
+}
+
+/* --- Base Typography --- */
+body { 
+    font-family: 'Lexend', sans-serif; 
+    background-color: #0d1117;
+    color: #fff;
+} 
+
+h1, h2, h3 { 
+    font-family: 'Sora', sans-serif; 
+}
+
+/* --- Animated Gradient Text --- */
+.text-gradient {
+    background: linear-gradient(90deg, #6366f1, #ec4899, #6366f1);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient-pan 4s ease infinite;
+}
+
+@keyframes gradient-pan { 
+    0% { background-position: 0% 50%; } 
+    50% { background-position: 100% 50%; } 
+    100% { background-position: 0% 50%; } 
+}
+
+/* --- Spinner --- */
+.spinner { 
+    border: 4px solid rgba(255, 255, 255, 0.2); 
+    border-top-color: #6366f1; 
+}
+
+/* --- Dynamic Background --- */
+.spotlight { 
+    pointer-events: none; 
+    position: fixed; 
+    top: var(--cursor-y); 
+    left: var(--cursor-x); 
+    transform: translate(-50%, -50%); 
+    width: 800px; 
+    height: 800px; 
+    background: radial-gradient(circle, rgba(6, 10, 250, 0.1), transparent 60%); 
+    z-index: -2; 
+    opacity: 1;
+}
+
+.blob { 
+    position: absolute; 
+    z-index: -1; 
+    border-radius: 50%; 
+    opacity: 0.2; 
+    filter: blur(120px); 
+    will-change: transform; 
+}
+
+.blob1 { 
+    width: 450px; 
+    height: 450px; 
+    top: -10%; 
+    left: -10%; 
+    background: #ec4899; 
+}
+
+.blob2 { 
+    width: 350px; 
+    height: 350px; 
+    bottom: -10%; 
+    right: -10%; 
+    background: #6366f1; 
+}
+
+/* --- Search Input (FIXED WHITE PATCH) --- */
+.form-input {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: rgba(31, 41, 55, 0.6); /* dark translucent bg */
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+    backdrop-filter: blur(6px);
+}
+
+.form-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-input:focus {
+    border-color: rgba(99, 102, 241, 0.6);
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
+    background-color: rgba(31, 41, 55, 0.8);
+}
+
+/* Optional Hover Glow (looks nice!) */
+.form-input:hover {
+    box-shadow: 0 0 8px rgba(99, 102, 241, 0.2);
+}
+
+/* --- Card Styles --- */
+.card-glow {
+    background: rgba(13, 17, 23, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-glow:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.4);
+    border-color: rgba(99, 102, 241, 0.5);
+}
+
+/* --- View Profile Button --- */
+.button-glow-view {
+    background-color: #1f2937; /* gray-800 */
+    color: #e5e7eb; /* gray-200 */
+    transition: all 0.3s ease-in-out;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+}
+
+.button-glow-view:hover {
+    background-color: #4f46e5; /* indigo-600 */
+    color: #fff;
+    box-shadow: 0 0 20px rgba(var(--main-indigo-rgb), 0.4); 
+    transform: translateY(-2px);
+}
+
+/* --- Skill Tags --- */
+.skill-tag-small {
+    background-color: #374151; /* gray-700 */
+    color: #d1d5db; /* gray-300 */
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.25rem 0.5rem;
+    border-radius: 9999px;
+}

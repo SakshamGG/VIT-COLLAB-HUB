@@ -1,0 +1,234 @@
+:root {
+    --cursor-x: 50vw;
+    --cursor-y: 50vh;
+    --main-indigo-rgb: 99, 102, 241;
+    --main-pink-rgb: 236, 72, 153;
+}
+
+/* --- Base Typography --- */
+body { 
+    font-family: 'Lexend', sans-serif; 
+    background-color: #0d1117;
+    color: #fff;
+    overflow-y: scroll;
+} 
+
+h1, h2, h3, h4 { 
+    font-family: 'Sora', sans-serif; 
+    color: #e2e8f0; 
+}
+
+/* --- Animated Gradient Text --- */
+.text-gradient {
+    background: linear-gradient(90deg, #6366f1, #ec4899, #6366f1);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient-pan 4s ease infinite;
+}
+
+@keyframes gradient-pan { 
+    0% { background-position: 0% 50%; } 
+    50% { background-position: 100% 50%; } 
+    100% { background-position: 0% 50%; } 
+}
+
+/* --- Dynamic Background --- */
+.spotlight { 
+    pointer-events: none; 
+    position: fixed; 
+    top: var(--cursor-y); 
+    left: var(--cursor-x); 
+    transform: translate(-50%, -50%); 
+    width: 800px; 
+    height: 800px; 
+    background: radial-gradient(circle, rgba(6, 10, 250, 0.1), transparent 60%); 
+    z-index: -2; 
+    opacity: 1;
+}
+
+.blob { 
+    position: absolute; 
+    z-index: -1; 
+    border-radius: 50%; 
+    opacity: 0.2; 
+    filter: blur(120px); 
+    will-change: transform; 
+}
+.blob1 { width: 450px; height: 450px; top: -10%; left: -10%; background: #ec4899; }
+.blob2 { width: 350px; height: 350px; bottom: -10%; right: -10%; background: #6366f1; }
+
+/* --- Card Styles --- */
+.card-glow {
+    background: rgba(13, 17, 23, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+    position: relative;
+    overflow: hidden;
+}
+
+/* --- Form Input --- */
+.form-input {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: rgba(31, 41, 55, 0.6); /* dark translucent bg */
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+    backdrop-filter: blur(6px);
+}
+.form-input::placeholder { color: rgba(255, 255, 255, 0.5); }
+.form-input:focus, .form-input:hover {
+    border-color: rgba(99, 102, 241, 0.6);
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
+    background-color: rgba(31, 41, 55, 0.8);
+}
+
+/* --- Button Styles --- */
+.button-glow-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.25rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    color: white;
+    background-image: linear-gradient(to right, #6366f1, #a855f7, #ec4899);
+    background-size: 200% auto;
+    transition: all 0.3s ease-in-out;
+    border: none;
+    cursor: pointer;
+}
+.button-glow-primary:hover:not(:disabled) {
+    background-position: right center;
+    box-shadow: 0 0 20px rgba(var(--main-indigo-rgb), 0.4), 0 0 20px rgba(var(--main-pink-rgb), 0.4);
+    transform: translateY(-2px);
+}
+.button-glow-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.button-glow-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.25rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    color: #e5e7eb; /* gray-200 */
+    background-color: #1f2937; /* gray-800 */
+    transition: all 0.3s ease-in-out;
+    border: 1px solid #374151; /* gray-700 */
+    cursor: pointer;
+}
+.button-glow-secondary:hover {
+    background-color: #374151; /* gray-700 */
+    border-color: #4b5563; /* gray-600 */
+    transform: translateY(-2px);
+}
+
+.button-glow-danger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.25rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    color: white;
+    background-color: #e11d48; /* rose-600 */
+    transition: all 0.3s ease-in-out;
+    border: none;
+    cursor: pointer;
+}
+.button-glow-danger:hover {
+    background-color: #f43f5e; /* rose-500 */
+    box-shadow: 0 0 20px rgba(225, 29, 72, 0.4);
+    transform: translateY(-2px);
+}
+
+/* --- Header Scroll --- */
+.header-scrolled {
+    background-color: rgba(13, 17, 23, 0.7);
+    backdrop-filter: blur(16px);
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+/* --- Chat Styles --- */
+#chatMessages {
+    scrollbar-width: thin;
+    scrollbar-color: #4b5563 #1f2937;
+}
+#chatMessages::-webkit-scrollbar { width: 6px; }
+#chatMessages::-webkit-scrollbar-track { background: #1f2937; }
+#chatMessages::-webkit-scrollbar-thumb { background-color: #4b5563; border-radius: 3px; }
+
+/* --- Kanban Board Styles --- */
+.kanban-column-container {
+    background-color: rgba(31, 41, 55, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    transition: background-color 0.2s ease-in-out;
+}
+.kanban-header {
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    padding: 0.75rem;
+    border-bottom: 2px solid;
+}
+.kanban-column {
+    min-height: 200px;
+    padding: 0.75rem;
+    space-y: 0.75rem; /* Handled by child margins */
+}
+.kanban-column > * + * {
+    margin-top: 0.75rem; /* space-y-3 */
+}
+.kanban-column-container.drag-over {
+    background-color: rgba(99, 102, 241, 0.2);
+}
+
+.task-card {
+    background-color: rgba(13, 17, 23, 0.5);
+    padding: 0.75rem;
+    border-radius: 0.375rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.task-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.task-card.opacity-50 {
+    opacity: 0.5;
+    transform: rotate(3deg);
+}
+
+/* --- Modal Styles --- */
+.modal-backdrop {
+    /* display: none; */ /* JS will handle this */
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+.modal-content {
+    background-color: #1f2937; /* gray-800 */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 28rem; /* md */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+

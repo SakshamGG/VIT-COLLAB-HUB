@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VIT Collab Hub | Unite, Innovate, Excel</title>
+<meta name="description" content="The ultimate platform for VIT students to find project partners, collaborate on innovative ideas, and build successful teams.">
+<meta name="keywords" content="VIT, Vellore, project, collaboration, team, innovation, students">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vitcollabhub.com/">
+<meta property="og:title" content="VIT Collab Hub | Unite, Innovate, Excel">
+<meta property="og:description" content="The ultimate platform for VIT students to find project partners.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="spotlight" id="spotlight"></div>
+
+    <header class="fixed top-0 left-0 right-0 z-50 border-b border-transparent" id="header">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <a href="#home" class="text-xl font-bold text-black logo-box">
+                        VIT <span class="text-gradient-logo">Collab Hub</span>
+                    </a>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#how-it-works" class="nav-link">How It Works</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <div class="hidden md:block">
+                    <a href="login.html" class="nav-button">Join Now</a>
+                </div>
+
+                <button class="md:hidden text-white" id="mobile-menu-btn" aria-label="Open mobile menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="md:hidden fixed inset-y-0 right-0 w-64 bg-gray-900 transform mobile-menu-closed z-50">
+            <div class="p-6">
+                <button id="close-menu" class="text-white mb-8" aria-label="Close mobile menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+                <nav class="space-y-4">
+                    <a href="#home" class="block text-white py-2">Home</a>
+                    <a href="#features" class="block text-gray-300 py-2">Features</a>
+                    <a href="#how-it-works" class="block text-gray-300 py-2">How It Works</a>
+                    <a href="#contact" class="block text-gray-300 py-2">Contact</a>
+                    <a href="login.html" class="nav-button w-full mt-6 text-center">Join Now</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="min-h-screen flex items-center justify-center relative bg-pattern overflow-hidden">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+
+        <div class="absolute top-20 left-10 w-20 h-20 bg-indigo-500 rounded-full opacity-20 floating floating-delay-1" style="animation-delay: -2s;"></div>
+        <div class="absolute bottom-20 right-10 w-16 h-16 bg-pink-500 rounded-full opacity-20 floating floating-delay-2" style="animation-delay: -4s;"></div>
+        <div class="absolute top-1/2 left-20 w-12 h-12 bg-purple-500 rounded-full opacity-20 floating floating-delay-3" style="animation-delay: -1s;"></div>
+        <div class="absolute top-1/4 right-1/4 w-10 h-10 bg-teal-400 rounded-full opacity-15 floating floating-slow" style="animation-delay: -7s;"></div>
+
+
+        <div class="container mx-auto px-6 text-center relative z-10" data-aos="fade-up">
+            <div class="floating">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    Unite, <span class="text-gradient-logo">Innovate</span>, Excel
+                </h1>
+            </div>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-black-300">
+                The ultimate platform for VIT students to find project partners, collaborate on innovative ideas, and build successful teams.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="login.html" class="hero-button bg-gradient-to-r from-indigo-500 to-pink-500 text-white px-8 py-4 rounded-full text-lg font-semibold">
+                    Find Your Partner
+                </a>
+                <a href="#features" class="hero-button border border-gray-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:border-indigo-500 hover:text-indigo-400">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Why Choose <span class="text-black">VIT <span class="text-gradient-logo">Collab Hub</span></span>?
+                </h2>
+                <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+                    Discover the features that make collaboration seamless and project success inevitable.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-glow p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="100" data-card-color="50,200,255">
+                    <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Find Your Fit</h3>
+                    <p class="text-gray-400">Browse detailed student profiles with skills and interests. Search and filter to find the perfect collaborators for your team.</p>
+                </div>
+
+                <div class="card-glow p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="200" data-card-color="255,100,180">
+                    <div class="w-16 h-16 bg-gradient-to-r from-pink-500 to-red-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Project Management</h3>
+                    <p class="text-gray-400">Built-in tools to track progress, set milestones, and ensure your team stays on track from concept to completion.</p>
+                </div>
+
+                <div class="card-glow p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="300" data-card-color="100,255,150">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-teal-500 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Real-time Collaboration</h3>
+                    <p class="text-gray-400">Seamless communication tools, file sharing, and collaborative workspaces to keep your team connected 24/7.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    How It <span class="text-gradient-logo">Works</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+                    Get started in three simple steps and transform your project ideas into reality.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full flex items-center justify-center mx-auto mb-6 transform hover:scale-110 transition-transform duration-300">
+                        <span class="text-2xl font-bold text-white">1</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Create Your Profile</h3>
+                    <p class="text-gray-400">Showcase your skills, interests, and project preferences to help others find you.</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-gradient-to-r from-pink-500 to-red-500 rounded-full flex items-center justify-center mx-auto mb-6 transform hover:scale-110 transition-transform duration-300">
+                        <span class="text-2xl font-bold text-white">2</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Find Your Team</h3>
+                    <p class="text-gray-400">Browse projects or post your own idea. Our smart matching connects you with compatible teammates.</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-gradient-to-r from-green-500 to-teal-500 rounded-full flex items-center justify-center mx-auto mb-6 transform hover:scale-110 transition-transform duration-300">
+                        <span class="text-2xl font-bold text-white">3</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Build & Launch</h3>
+                    <p class="text-gray-400">Collaborate using our integrated tools and bring your innovative project to life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-r from-indigo-800 to-pink-800">
+        <div class="container mx-auto px-6 text-center" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-white">
+                Ready to Start Your Next Project?
+            </h2>
+            
+            <p class="text-xl mb-8 text-gray-200 max-w-2xl mx-auto">
+                Join thousands of VIT students who are already collaborating and building amazing projects together.
+            </p> 
+            
+            <a href="login.html" class="bg-white text-indigo-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 inline-block">
+                Join VIT Collab Hub Today
+            </a>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <a href="#home" class="text-xl font-bold text-white">VIT <span class="text-gradient-logo">Collab Hub</span></a>
+                    </div>
+                    <p class="text-gray-400">Connecting VIT students for innovative collaboration and project success.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#features" class="hover:text-white transition-colors">Features</a></li>
+                        <li><a href="#how-it-works" class="hover:text-white transition-colors">How It Works</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Community Guidelines</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-4">Connect</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Discord Community</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">LinkedIn</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 VIT Collab Hub. Made by Team Non-Coders for VIT students.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-indigo-600 backdrop-blur-md rounded-full flex items-center justify-center text-white z-50 opacity-0 transform translate-y-20 transition-all duration-300 ease-out" aria-label="Back to top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg>
+    </a>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

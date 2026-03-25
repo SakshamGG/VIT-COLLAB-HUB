@@ -1,0 +1,58 @@
+/* login.css */
+
+/* --- Global Styles --- */
+/* login.css */
+body {
+  font-family: 'Lexend', sans-serif;
+}
+
+.label-color {
+  color: #444;
+}
+
+.login-btn {
+  background: linear-gradient(to right, #0056b3, #4f46e5);
+  transition: all 0.3s ease-in-out;
+}
+
+.login-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(to right, #00408a, #3f3acb);
+}
+
+a:hover img {
+  transform: scale(1.08);
+  transition: transform 0.3s ease-in-out;
+}
+
+
+/* --- Label color tweak --- */
+.label-color {
+  color: #1e293b; /* Slate-800 */
+}
+
+/* --- Input field enhancements --- */
+input {
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  border-color: #2563eb; /* Blue-600 */
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* --- Login button styling --- */
+.login-btn {
+  background: linear-gradient(90deg, #1e40af, #1e3a8a); /* Deep blue gradient */
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.3);
+}
+
+.login-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #1e40af);
+  box-shadow: 0 6px 16px rgba(30, 64, 175, 0.4);
+}
+
+/* --- Card subtle shadow for better depth --- */
+div.bg-white {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}

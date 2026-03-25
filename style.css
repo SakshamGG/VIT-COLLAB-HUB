@@ -1,0 +1,353 @@
+/* --- Base Styles (VTOP Color Scheme) --- */
+body {
+    font-family: 'Lexend', sans-serif;
+    /* Set the base light background color */
+    background-color: #FFFFFF;
+    /* Set the default text color */
+    color: #000000; /* Black*/
+    scroll-behavior: smooth;
+}
+
+/* --- Typography --- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sora', sans-serif;
+    color: #003366; /* Dark Blue */
+}
+
+/* UPDATED: 
+  Unifying all gradient text to use the new logo gradient.
+*/
+.text-gradient,
+.text-gradient-logo {
+    /* A unique purple-to-blue gradient */
+    background: linear-gradient(to right, #4F46E5, #0056b3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+
+
+/* --- Header & Navigation --- */
+#header {
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+}
+
+/* Style for the header when the user scrolls */
+.header-scrolled {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-color: #DDDDDD !important; /* gray-300 */
+}
+
+/* Navigation link styles */
+.nav-link {
+    position: relative;
+    color: #000000; /* Black */
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #0056b3; /* Dark Blue */
+}
+
+/* Underline effect for active nav link */
+.nav-link.active {
+    color: #0056b3; /* Dark Blue */
+    font-weight: 600;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #0056b3; /* Solid Dark Blue */
+    border-radius: 2px;
+}
+
+/* UPDATED: "Join Now" button
+  Now matches the hero button's style and hover for consistency.
+*/
+.nav-button {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 9999px; /* rounded-full */
+    background: #0056b3 !important; /* Unique Solid Blue */
+    color: #FFFFFF !important; /* White text */
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-button:hover {
+    background: #4F46E5 !important; /* New Purple color on hover */
+    transform: translateY(-1px) scale(1.05); /* Magnify + lift animation */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Mobile Menu Overrides */
+#mobile-menu {
+    background-color: #FFFFFF !important; /* Override bg-gray-900 */
+}
+#mobile-menu #close-menu {
+    color: #000000 !important; /* Override text-white */
+}
+#mobile-menu a.text-gray-300 {
+    color: #000000 !important; /* Default link color */
+}
+#mobile-menu a.text-white {
+    color: #0056b3 !important; /* Active link color */
+    font-weight: 600;
+}
+
+
+/* --- Spotlight Mouse Effect (Disabled) --- */
+.spotlight {
+    display: none;
+}
+
+/* --- Hero Section --- */
+/* UPDATED: 
+  Re-enabled subtle pattern.
+*/
+#home.bg-pattern {
+    background-image: none !important; /* Keeping grid pattern off for a cleaner look */
+}
+
+/* UPDATED: 
+  Re-enabled soft blobs for background color.
+*/
+.blob {
+    display: block;
+    position: absolute;
+    filter: blur(100px);
+    opacity: 0.3;
+    z-index: 1;
+}
+.blob1 {
+    width: 400px;
+    height: 400px;
+    top: 10%;
+    left: 10%;
+    background: #EBF5FF; /* Light Blue */
+    border-radius: 50%;
+}
+.blob2 {
+    width: 300px;
+    height: 300px;
+    bottom: 10%;
+    right: 10%;
+    background: #F0E6FF; /* Light Purple */
+    border-radius: 50%;
+}
+
+
+/* UPDATED: 
+  Hiding *only* the small colorful floating bubbles.
+*/
+#home > div[class*="absolute"] {
+    display: none !important;
+}
+
+/* Floating animation for decorative elements (Kept for heading) */
+.floating {
+    animation: floating 6s ease-in-out infinite;
+}
+.floating-slow {
+    animation: floating 10s ease-in-out infinite;
+}
+.floating-delay-1 { animation-delay: -1s; }
+.floating-delay-2 { animation-delay: -2s; }
+.floating-delay-3 { animation-delay: -3s; }
+
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* --- Features Section --- */
+
+/* UPDATED: 
+  Make subheading text black
+*/
+#features p.max-w-2xl,
+#how-it-works p.max-w-2xl {
+    color: #000000 !important; /* Black */
+}
+
+/* Glowing card override */
+.card-glow {
+    position: relative;
+    overflow: hidden;
+    background-color: #f9f9f9 !important; /* Light gray card */
+    border: 1px solid #DDDDDD !important; /* Light border */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+/* Disable glow effect */
+.card-glow::before {
+    display: none;
+}
+.card-glow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    border-color: #DDDDDD;
+}
+.card-glow:hover::before {
+    display: none;
+}
+/* Override icon backgrounds */
+.card-glow .w-16.h-16 {
+    background: #0056b3 !important; /* Solid blue */
+}
+
+/* --- How It Works Section --- */
+#how-it-works {
+    background-color: #F0F7FF !important; /* Light blue bg */
+}
+/* Override step icon backgrounds */
+#how-it-works .w-20.h-20 {
+    background: #007BFF !important; /* Lighter blue */
+}
+
+
+/* --- CTA Section --- */
+section.py-20.bg-gradient-to-r {
+    background: #0056b3 !important; /* Dark blue bg */
+}
+/* Override CTA button */
+section.py-20.bg-gradient-to-r a {
+    background-color: #F0F7FF !important; /* White */
+    color: #000000 !important; /* Black text */
+}
+section.py-20.bg-gradient-to-r a:hover {
+    background-color: #0793ff !important; /* Blue */
+}
+
+/* --- Footer --- */
+footer#contact {
+    background-color: #FFFFFF !important; /* White footer */
+    border-top: 1px solid #EEEEEE;
+}
+footer h4, footer a, footer p, footer li {
+    color: #555555 !important;
+}
+footer h4 {
+    color: #003366 !important; /* Dark blue heading */
+}
+footer a:hover {
+    color: #0056b3 !important; /* Accent blue */
+}
+/* Override footer logo text */
+footer .text-gradient {
+    color: #0056b3 !important;
+}
+footer .border-gray-800 {
+    border-color: #EEEEEE !important; /* Light border */
+}
+
+
+/* --- Back to Top Button --- */
+#back-to-top {
+    background-color: #0056b3 !important; /* Dark blue */
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+#back-to-top.show-back-to-top {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#back-to-top:hover {
+    background-color: #007BFF !important; /* Lighter blue */
+    transform: scale(1.1) translateY(0);
+}
+
+/* --- Mobile Menu Animation --- */
+.mobile-menu-open {
+    transform: translateX(0);
+    transition: transform 0.3s ease-in-out;
+}
+.mobile-menu-closed {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+/* ===============================================
+    NEW STYLES (Your Requested Changes)
+===============================================
+*/
+
+/* --- 1. Header Logo Box --- */
+.logo-box {
+    display: inline-block;
+    border: 2px solid #004a99; /* Dark blue border */
+    padding: 6px 12px;
+    border-radius: 8px; /* Rounded corners */
+    transition: all 0.3s ease;
+    vertical-align: middle; /* Aligns box with text */
+    font-size: 1.25rem; /* text-xl */
+    line-height: 1.75rem;
+    font-weight: 700 !important; /* font-bold */
+}
+/* Make the black "VIT" part of the logo match the box */
+.logo-box {
+    color: #003366 !important; /* Dark Blue */
+}
+.logo-box:hover {
+    background-color: #F0F7FF; /* Light blue on hover */
+    border-color: #0056b3;
+}
+
+
+/* --- 2. New Logo Gradient Text --- */
+/* This is now handled by the unified .text-gradient-logo at the top */
+
+/* Ensure footer logo doesn't get this gradient */
+footer .text-gradient-logo {
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: unset !important;
+    background-clip: unset !important;
+    text-fill-color: unset !important;
+    color: #0056b3 !important; /* Fallback to accent blue */
+}
+
+
+/* --- 3. Hero Button Updates --- */
+/* "Find Your Partner" Button */
+.hero-button[href="login.html"] {
+    background: #0056b3 !important; /* Unique Solid Blue */
+    color: #FFFFFF !important; /* White text */
+    font-weight: 600;
+    transition: all 0.3s ease; /* Add transition for animation */
+}
+.hero-button[href="login.html"]:hover {
+    background: #4F46E5 !important; /* New Purple color on hover */
+    transform: scale(1.05); /* Magnify animation */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* "Learn More" Button (Outline) - Kept from VTOP theme */
+.hero-button[href="#features"] {
+    color: #0056b3 !important;
+    border-color: #0056b3 !important;
+    transition: all 0.3s ease;
+}
+.hero-button[href="#features"]:hover {
+    background: #EBF5FF; /* Light blue */
+    border-color: #0056b3 !important;
+    color: #0056b3 !important;
+    transform: scale(1.05); /* Add magnify here too */
+}
+
+/* --- 4. Logo Sizing & Alignment (REMOVED) --- 
+  No longer needed as we removed the box from the H2
+*/
